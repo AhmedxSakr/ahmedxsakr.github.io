@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <title>Ahmed Sakr | General Accountant | ERP Systems &amp; Financial Operations</title>
@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/jpeg" href="assets/ahmed_sakr_thumbnail.jpg">
 </head>
-<body class="light rtl" dir="rtl">
+<body dir="ltr">
 
 <header class="site-header" id="siteHeader">
   <div class="scroll-progress" id="scrollProgress"></div>
@@ -342,8 +342,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const EMAILJS_SERVICE_ID = ""; // Enter Service ID here (e.g. "service_xxxxxxx")
   const EMAILJS_TEMPLATE_ID = ""; // Enter Template ID here (e.g. "template_xxxxxxx")
 
-  let currentLang = localStorage.getItem("cv-lang") || "ar";
-  let currentTheme = localStorage.getItem("cv-theme") || "light";
+  let currentLang = localStorage.getItem("cv-lang-v2") || "en";
+  let currentTheme = localStorage.getItem("cv-theme-v2") || "dark";
 
   // Elements
   const body = document.body;
@@ -401,7 +401,7 @@ document.addEventListener("DOMContentLoaded", () => {
   themeToggle.addEventListener("click", () => {
     const isLight = body.classList.toggle("light");
     currentTheme = isLight ? "light" : "dark";
-    localStorage.setItem("cv-theme", currentTheme);
+    localStorage.setItem("cv-theme-v2", currentTheme);
     themeToggle.textContent = isLight ? "Dark" : "Light";
     
     // Add subtle visual scale click effect
@@ -412,7 +412,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // --- LANGUAGE SWITCHER ---
   langToggle.addEventListener("click", () => {
     currentLang = currentLang === "en" ? "ar" : "en";
-    localStorage.setItem("cv-lang", currentLang);
+    localStorage.setItem("cv-lang-v2", currentLang);
     applyLanguage(currentLang);
     
     // Add subtle visual scale click effect
